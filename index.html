@@ -22,13 +22,13 @@
     line-height: 1.5;
   }
   .page { max-width: 760px; margin: 0 auto; }
-  header h1 { font-size: 1.7rem; margin: 0; color: var(--bleu); letter-spacing: -0.2px; }
+  header h1 { font-size: 1.7rem; margin: 0; color: var(--bleu); }
   header p { margin: 4px 0 18px; color: var(--doux); font-size: 0.95rem; }
   .tuiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin-bottom: 22px; }
-  .tuile { background: #ffffff; border: 1px solid var(--bord); border-radius: 18px; padding: 14px 16px; box-shadow: 0 2px 10px rgba(70, 140, 180, 0.08); }
+  .tuile { background: #fff; border: 1px solid var(--bord); border-radius: 18px; padding: 14px 16px; box-shadow: 0 2px 10px rgba(70,140,180,0.08); }
   .tuile .valeur { font-size: 1.8rem; font-weight: 700; color: var(--bleu); line-height: 1.1; }
   .tuile .libelle { font-size: 0.85rem; color: var(--doux); margin-top: 4px; }
-  section { background: #ffffff; border: 1px solid var(--bord); border-radius: 20px; padding: 16px 18px 18px; margin-bottom: 16px; box-shadow: 0 2px 12px rgba(70, 140, 180, 0.08); }
+  section { background: #fff; border: 1px solid var(--bord); border-radius: 20px; padding: 16px 18px 18px; margin-bottom: 16px; box-shadow: 0 2px 12px rgba(70,140,180,0.08); }
   section h2 { font-size: 1.15rem; margin: 0 0 10px; color: var(--bleu); display: flex; align-items: center; gap: 8px; }
   ul { margin: 0; padding-left: 4px; list-style: none; }
   li { padding: 6px 0; border-bottom: 1px solid #eef5fa; }
@@ -36,7 +36,6 @@
   .tableau { width: 100%; border-collapse: collapse; font-size: 0.93rem; }
   .tableau th { text-align: left; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.5px; color: var(--doux); padding: 6px 8px 8px 0; border-bottom: 1px solid var(--bord); }
   .tableau td { padding: 9px 8px 9px 0; border-bottom: 1px solid #eef5fa; vertical-align: top; }
-  .tableau tr:last-child td { border-bottom: 0; }
   .projet { font-weight: 600; color: var(--bleu); white-space: nowrap; }
   .quand { color: var(--doux); white-space: nowrap; }
   .note { display: inline-block; background: var(--bleu-doux); color: var(--bleu); border-radius: 10px; padding: 5px 10px; font-size: 0.9rem; margin-bottom: 10px; }
@@ -47,52 +46,88 @@
 <div class="page">
   <header>
     <h1>Mon journal du matin</h1>
-    <p>Mardi 22 décembre · mis à jour chaque jour à 8h</p>
+    <p>Jeudi 24 décembre · mis à jour chaque jour à 8h</p>
   </header>
+
   <div class="tuiles">
     <div class="tuile"><div class="valeur">5</div><div class="libelle">Nouvelles du jour</div></div>
-    <div class="tuile"><div class="valeur">4</div><div class="libelle">Mails reçus</div></div>
+    <div class="tuile"><div class="valeur">7</div><div class="libelle">Mails retenus</div></div>
     <div class="tuile"><div class="valeur">11</div><div class="libelle">Choses à faire</div></div>
-    <div class="tuile"><div class="valeur">10</div><div class="libelle">Jours avant le 1er rappel potager</div></div>
+    <div class="tuile"><div class="valeur">8</div><div class="libelle">Jours avant le 1er rappel potager</div></div>
   </div>
+
+  <section>
+    <h2>🌤️ Météo à Noeux-les-Mines</h2>
+    <ul>
+      <li><b>Douceur grise</b> : 10 °C le matin, 12 à 13 °C l'après-midi, ciel couvert avec un peu de bruine.</li>
+      <li><b>Vent</b> : ouest 25 à 30 km/h, rafales jusqu'à 55 km/h en soirée.</li>
+      <li><b>Gel</b> : aucun risque, les températures restent au-dessus de 10 °C toute la journée.</li>
+      <li><b>Journée courte</b> : soleil de 8h48 à 16h49.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>⭐ À faire aujourd'hui</h2>
+    <ul>
+      <li><b>Cadeaux et courses</b> : dernier jour avant le réveillon. Ta liste est dans l'appli listes de cadeaux.</li>
+      <li><b>Bois</b> : rentrer ce qui est dehors avant les rafales de ce soir.</li>
+      <li><b>Caisse d'Épargne</b> : un avis d'échéance est arrivé hier, à ouvrir dans l'appli.</li>
+      <li><b>Permis</b> : ta demande en ligne est acceptée, le permis arrive par courrier.</li>
+    </ul>
+  </section>
+
   <section>
     <h2>☀️ Nouvelles fraîches</h2>
     <ul>
-      <li>🛍️ <b>Soldes d'hiver</b> : prolongées d'une semaine pour soutenir les commerçants.</li>
-      <li>⚠️ <b>Rappel de magret de canard séché</b> partout en France, risque de listériose.</li>
-      <li>💻 <b>Cyberattaques</b> : la BCE conseille de garder un peu de liquide chez soi.</li>
-      <li>❄️ <b>Neige</b> : routes glissantes sur une partie de la France.</li>
-      <li>🎮 <b>Zelda</b> : Nintendo Direct sur le film aujourd'hui à 15h.</li>
+      <li>🎮 <b>Zelda</b> : le remake d'Ocarina of Time sur Switch 2 est à 59,99 € sur Cdiscount, et Nintendo dit vouloir continuer les remakes de ses classiques (Majora's Mask, Earthbound).</li>
+      <li>🌷 <b>Pas-de-Calais</b> : le palmarès « Fleurir le Pas-de-Calais » a été dévoilé au parc d'Olhain, 104 communes candidates.</li>
+      <li>🐶 <b>Loos-en-Gohelle</b> : trois chiots spitz nains volés chez une éleveuse, elle lance un appel.</li>
+      <li>🎆 <b>Fêtes</b> : la Somme interdit artifices et armes jusqu'au 4 janvier, et les free parties aussi.</li>
+      <li>🎅 <b>Insolite</b> : des maires du Loir-et-Cher ont pris des arrêtés pour autoriser le père Noël à survoler et stationner sur les toits.</li>
     </ul>
   </section>
+
   <section>
     <h2>📬 Tes mails</h2>
-    <span class="note">✅ Rien d'urgent ce matin</span>
+    <span class="note">⚠️ Permis accepté, et le compte hotmail a de nouvelles connexions à vérifier</span>
     <table class="tableau">
       <tr><th>Boîte</th><th>De</th><th>Objet</th></tr>
-      <tr><td>mickeywillis20</td><td>Temu</td><td>Ton colis est suivi chez Colissimo</td></tr>
-      <tr><td>jujuwillis8</td><td>Caisse d'Épargne</td><td>Convocation à l'assemblée générale</td></tr>
-      <tr><td>jujuwillis8</td><td>Composio</td><td>Alertes d'activité</td></tr>
-      <tr><td>jujuwillis8</td><td>Perplexity</td><td>Nouvelles conditions d'utilisation</td></tr>
+      <tr><td>jujuwillis8</td><td>Mon permis de conduire</td><td>Permis de conduire : acceptation de ta demande</td></tr>
+      <tr><td>jujuwillis8</td><td>Caisse d'Epargne Hauts de France</td><td>Vous avez reçu un nouveau document (Avis d'echeance)</td></tr>
+      <tr><td>jujuwillis8</td><td>IKEA</td><td>Information : incident de sécurité des données</td></tr>
+      <tr><td>jujuwillis8</td><td>Instagram</td><td>Alerte de sécurité : votre profil a été verrouillé</td></tr>
+      <tr><td>mickeywillis20</td><td>Compte Microsoft</td><td>Composio (Outlook) connecté au compte mi**2@hotmail.fr</td></tr>
+      <tr><td>hotmail</td><td>Compte Microsoft</td><td>Des informations de sécurité du compte Microsoft ont été ajoutées</td></tr>
+      <tr><td>hotmail</td><td>Nintendo</td><td>Voici la bande-annonce officielle du film The Legend of Zelda</td></tr>
     </table>
   </section>
+
+  <section>
+    <h2>📅 Ton agenda</h2>
+    <ul>
+      <li><b>Jeudi 24 au dimanche 27</b> : rien d'enregistré dans l'agenda.</li>
+      <li><b>Vendredi 25</b> : Noël, et le planning des repas tombe à 18h45.</li>
+    </ul>
+  </section>
+
   <section>
     <h2>📝 À faire par projet</h2>
     <table class="tableau">
       <tr><th>Projet</th><th>Quand</th><th>À faire</th></tr>
-      <tr><td class="projet">Potager</td><td class="quand">1er janvier</td><td>Récolter les topinambours et les poireaux, remettre les feuilles mortes</td></tr>
-      <tr><td class="projet">Potager</td><td class="quand">15 janvier</td><td>Acheter les graines</td></tr>
-      <tr><td class="projet">Travaux</td><td class="quand">Cette semaine</td><td>Donner la liste des travaux qui restent, pièce par pièce</td></tr>
-      <tr><td class="projet">Travaux</td><td class="quand">Cette semaine</td><td>Dire s'il y a une date limite de fin</td></tr>
-      <tr><td class="projet">Travaux</td><td class="quand">À chaque étape</td><td>Prendre des photos avant et après</td></tr>
+      <tr><td class="projet">Outils maison</td><td class="quand">Aujourd'hui</td><td>Installer l'espace pompe à chaleur sur l'écran d'accueil, il réunit le calculateur et l'atelier</td></tr>
+      <tr><td class="projet">Outils maison</td><td class="quand">Aujourd'hui</td><td>Essayer le modificateur de voix avec ton vrai micro</td></tr>
+      <tr><td class="projet">Cadeaux</td><td class="quand">Aujourd'hui</td><td>Finir les cadeaux, la liste est à jour avec les anniversaires</td></tr>
+      <tr><td class="projet">Entretien</td><td class="quand">Cette semaine</td><td>Saisir le dernier passage fait dans le carnet, avec le coût</td></tr>
+      <tr><td class="projet">Travaux</td><td class="quand">À chaque étape</td><td>Photos avant et après, et le budget payé au fur et à mesure</td></tr>
       <tr><td class="projet">Fuite</td><td class="quand">Dès que possible</td><td>Couper la feutrine imbibée, laisser 2 à 3 cm avec le mur</td></tr>
       <tr><td class="projet">Fuite</td><td class="quand">Dès que possible</td><td>Vérifier la gouttière et la descente d'eau</td></tr>
-      <tr><td class="projet">Fuite</td><td class="quand">Après la prochaine pluie</td><td>Contrôler s'il y a encore une trace d'eau</td></tr>
-      <tr><td class="projet">Cuisine</td><td class="quand">Vendredi 25, 18h45</td><td>Planning des repas de la semaine</td></tr>
-      <tr><td class="projet">Cuisine</td><td class="quand">Cette semaine</td><td>Valider les dîners de la semaine</td></tr>
-      <tr><td class="projet">Bois</td><td class="quand">Avant la pluie</td><td>Couper et rentrer du bois</td></tr>
+      <tr><td class="projet">Bois</td><td class="quand">Avant ce soir</td><td>Rentrer le bois avant les rafales, le compteur de bois a la projection</td></tr>
+      <tr><td class="projet">Potager</td><td class="quand">1er janvier</td><td>Récolter les topinambours et les poireaux, remettre les feuilles mortes</td></tr>
+      <tr><td class="projet">Potager</td><td class="quand">15 janvier</td><td>Acheter les graines</td></tr>
+      <tr><td class="projet">Cuisine</td><td class="quand">Vendredi 18h45</td><td>Planning des repas de la semaine, avec les plats préférés des enfants</td></tr>
     </table>
   </section>
+
   <footer>Bobby · ton journal du matin</footer>
 </div>
 </body>
