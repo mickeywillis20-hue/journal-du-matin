@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mon journal du matin</title>
+<style>
+  :root {
+    --bleu: #2f6f8f;
+    --bleu-doux: #eaf4fb;
+    --bleu-carte: #f4f9fd;
+    --texte: #23323c;
+    --doux: #5c7384;
+    --bord: #d6e8f3;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 22px 16px 40px;
+    font-family: -apple-system, "Segoe UI", Roboto, Helvetica, sans-serif;
+    color: var(--texte);
+    background: linear-gradient(170deg, #eaf6fd 0%, #f3f9fe 45%, #eef6fb 100%);
+    line-height: 1.5;
+  }
+  .page { max-width: 760px; margin: 0 auto; }
+  header h1 {
+    font-size: 1.7rem;
+    margin: 0;
+    color: var(--bleu);
+    letter-spacing: -0.2px;
+  }
+  header p { margin: 4px 0 18px; color: var(--doux); font-size: 0.95rem; }
+  .tuiles {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 12px;
+    margin-bottom: 22px;
+  }
+  .tuile {
+    background: #ffffff;
+    border: 1px solid var(--bord);
+    border-radius: 18px;
+    padding: 14px 16px;
+    box-shadow: 0 2px 10px rgba(70, 140, 180, 0.08);
+  }
+  .tuile .valeur { font-size: 1.8rem; font-weight: 700; color: var(--bleu); line-height: 1.1; }
+  .tuile .libelle { font-size: 0.85rem; color: var(--doux); margin-top: 4px; }
+  section {
+    background: #ffffff;
+    border: 1px solid var(--bord);
+    border-radius: 20px;
+    padding: 16px 18px 18px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 12px rgba(70, 140, 180, 0.08);
+  }
+  section h2 {
+    font-size: 1.15rem;
+    margin: 0 0 10px;
+    color: var(--bleu);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  ul { margin: 0; padding-left: 4px; list-style: none; }
+  li { padding: 6px 0; border-bottom: 1px solid #eef5fa; }
+  li:last-child { border-bottom: 0; }
+  li b { color: var(--texte); }
+  a { color: var(--bleu); }
+  .tableau { width: 100%; border-collapse: collapse; font-size: 0.93rem; }
+  .tableau th {
+    text-align: left;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--doux);
+    padding: 6px 8px 8px 0;
+    border-bottom: 1px solid var(--bord);
+  }
+  .tableau td { padding: 9px 8px 9px 0; border-bottom: 1px solid #eef5fa; vertical-align: top; }
+  .tableau tr:last-child td { border-bottom: 0; }
+  .projet { font-weight: 600; color: var(--bleu); white-space: nowrap; }
+  .quand { color: var(--doux); white-space: nowrap; }
+  .note {
+    display: inline-block;
+    background: var(--bleu-doux);
+    color: var(--bleu);
+    border-radius: 10px;
+    padding: 5px 10px;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+  }
+  footer { text-align: center; color: var(--doux); font-size: 0.8rem; margin-top: 18px; }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <h1>Mon journal du matin</h1>
+    <p>Dimanche 27 décembre · mis à jour chaque jour à 8h</p>
+  </header>
+
+  <div class="tuiles">
+    <div class="tuile"><div class="valeur">6</div><div class="libelle">Nouvelles du jour</div></div>
+    <div class="tuile"><div class="valeur">3</div><div class="libelle">Mails retenus</div></div>
+    <div class="tuile"><div class="valeur">5</div><div class="libelle">Choses à faire</div></div>
+    <div class="tuile"><div class="valeur">5</div><div class="libelle">Jours avant le 1er rappel potager</div></div>
+  </div>
+
+  <section>
+    <h2>🌤️ Météo à Noeux-les-Mines</h2>
+    <ul>
+      <li><b>Bruine au petit matin</b> : 4 à 5 °C au lever, 8 à 10 °C l'après-midi, ciel gris avec quelques éclaircies.</li>
+      <li><b>Vent d'ouest</b> : 15 à 20 km/h, rafales jusqu'à 45 km/h dans la matinée. Le vent tombe en soirée.</li>
+      <li><b>Gel</b> : aucun risque, les minimales restent autour de 4 °C.</li>
+      <li><b>Littoral</b> : vigilance jaune vagues-submersion dans le Pas-de-Calais. Rien de spécial à Noeux, mais prudence près de la mer.</li>
+      <li><b>Journée courte</b> : soleil de 8h49 à 16h51.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>⭐ À faire aujourd'hui</h2>
+    <ul>
+      <li><b>Bois</b> : rentrer ce qui traîne encore dehors, les rafales de la matinée vont le mouiller.</li>
+      <li><b>Potager</b> : remettre les feuilles mortes bougées par le vent d'hier soir et vérifier le paillage.</li>
+      <li><b>Termux</b> : relancer le tunnel du téléphone si tu veux que freebuff pilote le téléphone.</li>
+      <li><b>Sapin</b> : si tu sors le sapin naturel, la collecte de Béthune est ouverte depuis hier, jusqu'au 22 janvier.</li>
+      <li><b>Cuisine</b> : me dire si tu fais un repas de fête le 31 et le 1er, pour adapter le planning de vendredi.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>☀️ Nouvelles fraîches</h2>
+    <ul>
+      <li>🎮 <b>Zelda</b> : le remake d'Ocarina of Time reste numéro 1 des ventes sur l'eShop de la Switch 2 pour la semaine de Noël, avec plus de 750 000 exemplaires vendus au Japon. <a href="https://nintendoeverything.com/nintendo-switch-2-eshop-charts-december-27-2026">le classement</a></li>
+      <li>📦 <b>Pack Switch 2</b> : le pack console + Ocarina of Time est de retour en stock chez Cdiscount à 499,99 euros, le jeu en code de téléchargement. <a href="https://www.ouest-france.fr/shopping/jeux-video/cest-confirme-le-pack-nintendo-switch-2-avec-zelda-ocarina-of-time-est-de-retour-en-stock-ce-dimanche-matin-et-les-fans-de-zelda-foncent-10d8128c-fe13-11f1-941a-fad2d65d6924">voir l'offre</a></li>
+      <li>🌊 <b>Littoral</b> : vigilance jaune vagues-submersion ce dimanche dans le Pas-de-Calais, avec de grandes marées et du vent. Les promeneurs sont appelés à rester prudents. <a href="https://www.ouest-france.fr/meteo/une-vigilance-jaune-vague-submersion-sur-les-cotes-bretonnes-et-dans-le-pas-de-calais-ce-dimanche-les-promeneurs-appeles-a-la-prudence-2a2ca08e-011c-11f2-8655-5e6c9321deed">l'article</a></li>
+      <li>🏠 <b>Sécheresse</b> : 2 141 nouvelles communes de 62 départements sont reconnues en état de catastrophe naturelle, arrêté publié le 24 décembre. <a href="https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/secheresse/l-etat-de-catastrophe-naturelle-en-raison-de-la-sucheresse-de-2026-reconnu-pour-plus-de-2-000-nouvelles-communes-en-france_8345240.html">la liste</a></li>
+      <li>🌳 <b>Béthune</b> : collecte de sapins de Noël du 26 décembre au 22 janvier, huit points dans la ville. Nouveauté cette année, les vieilles décorations sont aussi reprises. <a href="https://www.horizonactu.fr/actualite-51026-bethune-pendant-un-mois-offrez-une-seconde-vie-a-vos-sapins-et-decorations-de-noel">les points de collecte</a></li>
+      <li>🐸 <b>Jardin</b> : les mares font leur retour dans les jardins, et l'hiver est la bonne saison pour en creuser une. Villeneuve-d'Ascq propose des formations gratuites. <a href="https://www.tf1info.fr/environnement-ecologie/video-tf1-nord-ca-bouge-pas-mal-autour-de-plus-en-plus-populaires-les-mares-de-jardin-recreent-tout-un-ecosysteme-2484892.html">la vidéo</a></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>📬 Tes mails</h2>
+    <span class="note">💳 Facture RED by SFR de décembre arrivée, aucun mail urgent ailleurs</span>
+    <table class="tableau">
+      <tr><th>Boîte</th><th>De</th><th>Objet</th></tr>
+      <tr><td>mickeywillis20</td><td>SFR</td><td>Ta facture RED fixe de décembre 2026, ligne 09 87 75 64 49</td></tr>
+      <tr><td>jujuwillis8</td><td>Google</td><td>Alerte de sécurité : nouvelle connexion depuis un Android (ton téléphone)</td></tr>
+      <tr><td>hotmail</td><td>Google</td><td>Connexion à Tailscale avec ton compte Google hier à 10h46</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>📅 Ton agenda</h2>
+    <ul>
+      <li><b>Dimanche 27 au mercredi 30</b> : rien d'enregistré dans l'agenda.</li>
+      <li><b>Jeudi 31 décembre</b> : rien de noté pour le réveillon, dis-moi si je dois poser quelque chose.</li>
+      <li><b>Vendredi 1er janvier</b> : le planning des repas de la semaine tombe à 18h45, avec la liste de courses.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>📝 À faire par projet</h2>
+    <table class="tableau">
+      <tr><th>Projet</th><th>Quand</th><th>À faire</th></tr>
+      <tr><td class="projet">Termux</td><td class="quand">Aujourd'hui</td><td>Relancer le tunnel du téléphone si tu veux que freebuff le pilote</td></tr>
+      <tr><td class="projet">Outils maison</td><td class="quand">Cette semaine</td><td>Importer les anciennes sauvegardes dans travaux + entretien et dans jeux du soir</td></tr>
+      <tr><td class="projet">Cadeaux</td><td class="quand">Quand un colis arrive</td><td>Cocher « colis reçu » pour sortir le cadeau des alertes de retard</td></tr>
+      <tr><td class="projet">Potager</td><td class="quand">1er janvier</td><td>Récolter topinambours et poireaux, remettre les feuilles mortes</td></tr>
+      <tr><td class="projet">Cuisine</td><td class="quand">Avant vendredi</td><td>Me dire si tu fais un repas de fête le 31 et le 1er, pour adapter le planning</td></tr>
+      <tr><td class="projet">Bois</td><td class="quand">Aujourd'hui</td><td>Rentrer le bois dehors avant les rafales et la bruine</td></tr>
+    </table>
+  </section>
+
+  <footer>Bobby · ton journal du matin</footer>
+</div>
+</body>
+</html>
