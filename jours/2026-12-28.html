@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mon journal du matin</title>
+<style>
+  :root {
+    --bleu: #2f6f8f;
+    --bleu-doux: #eaf4fb;
+    --bleu-carte: #f4f9fd;
+    --texte: #23323c;
+    --doux: #5c7384;
+    --bord: #d6e8f3;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 22px 16px 40px;
+    font-family: -apple-system, "Segoe UI", Roboto, Helvetica, sans-serif;
+    color: var(--texte);
+    background: linear-gradient(170deg, #eaf6fd 0%, #f3f9fe 45%, #eef6fb 100%);
+    line-height: 1.5;
+  }
+  .page { max-width: 760px; margin: 0 auto; }
+  header h1 {
+    font-size: 1.7rem;
+    margin: 0;
+    color: var(--bleu);
+    letter-spacing: -0.2px;
+  }
+  header p { margin: 4px 0 18px; color: var(--doux); font-size: 0.95rem; }
+  .tuiles {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 12px;
+    margin-bottom: 22px;
+  }
+  .tuile {
+    background: #ffffff;
+    border: 1px solid var(--bord);
+    border-radius: 18px;
+    padding: 14px 16px;
+    box-shadow: 0 2px 10px rgba(70, 140, 180, 0.08);
+  }
+  .tuile .valeur { font-size: 1.8rem; font-weight: 700; color: var(--bleu); line-height: 1.1; }
+  .tuile .libelle { font-size: 0.85rem; color: var(--doux); margin-top: 4px; }
+  section {
+    background: #ffffff;
+    border: 1px solid var(--bord);
+    border-radius: 20px;
+    padding: 16px 18px 18px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 12px rgba(70, 140, 180, 0.08);
+  }
+  section h2 {
+    font-size: 1.15rem;
+    margin: 0 0 10px;
+    color: var(--bleu);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  ul { margin: 0; padding-left: 4px; list-style: none; }
+  li { padding: 6px 0; border-bottom: 1px solid #eef5fa; }
+  li:last-child { border-bottom: 0; }
+  li b { color: var(--texte); }
+  a { color: var(--bleu); }
+  .tableau { width: 100%; border-collapse: collapse; font-size: 0.93rem; }
+  .tableau th {
+    text-align: left;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--doux);
+    padding: 6px 8px 8px 0;
+    border-bottom: 1px solid var(--bord);
+  }
+  .tableau td { padding: 9px 8px 9px 0; border-bottom: 1px solid #eef5fa; vertical-align: top; }
+  .tableau tr:last-child td { border-bottom: 0; }
+  .projet { font-weight: 600; color: var(--bleu); white-space: nowrap; }
+  .quand { color: var(--doux); white-space: nowrap; }
+  .note {
+    display: inline-block;
+    background: var(--bleu-doux);
+    color: var(--bleu);
+    border-radius: 10px;
+    padding: 5px 10px;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+  }
+  footer { text-align: center; color: var(--doux); font-size: 0.8rem; margin-top: 18px; }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <h1>Mon journal du matin</h1>
+    <p>Lundi 28 décembre · mis à jour chaque jour à 8h</p>
+  </header>
+
+  <div class="tuiles">
+    <div class="tuile"><div class="valeur">6</div><div class="libelle">Nouvelles du jour</div></div>
+    <div class="tuile"><div class="valeur">0</div><div class="libelle">Mails retenus</div></div>
+    <div class="tuile"><div class="valeur">3</div><div class="libelle">Choses à faire</div></div>
+    <div class="tuile"><div class="valeur">4</div><div class="libelle">Jours avant le 1er rappel potager</div></div>
+  </div>
+
+  <section>
+    <h2>🌤️ Météo à Noeux-les-Mines</h2>
+    <ul>
+      <li><b>Douceur grise</b> : 6 à 11 °C, ciel couvert le matin, quelques éclaircies dans l'après-midi.</li>
+      <li><b>Pluie</b> : presque rien, 0 à 0,5 mm. Le sol reste humide mais la journée est sèche.</li>
+      <li><b>Vent d'ouest</b> : 20 km/h, rafales jusqu'à 45 km/h. Il faiblit en soirée.</li>
+      <li><b>Gel</b> : aucun risque aujourd'hui. Le froid arrive en fin de semaine.</li>
+      <li><b>À venir</b> : environ 10 °C de perdus d'ici le 1er janvier, avec des maximales autour de 5 °C et peut-être les premiers flocons. Mardi est la journée la plus calme de la semaine.</li>
+      <li><b>Journée courte</b> : soleil de 8h49 à 16h51.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>⭐ À faire aujourd'hui</h2>
+    <ul>
+      <li><b>Rien d'obligatoire</b> : l'agenda est vide aujourd'hui. Profites-en, c'est la journée la plus calme côté météo.</li>
+      <li><b>Bois</b> : rentrer ce qui reste dehors tant qu'il ne pleut pas. Mercredi et vendredi s'annoncent venteux et pluvieux.</li>
+      <li><b>Récap du lundi</b> : il arrive juste après, vers 10h.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>☀️ Nouvelles fraîches</h2>
+    <ul>
+      <li>❄️ <b>Froid</b> : environ 10 °C de perdus d'ici la fin de la semaine dans le Nord et le Pas-de-Calais, avec des températures négatives et peut-être des flocons pour le premier week-end de 2027. <a href="https://actu.fr/meteo/meteo-10c-de-perdus-dici-la-fin-de-la-semaine-le-froid-de-retour-et-peut-etre-la-neige-dans-le-nord-pas-de-calais_65224146.html">l'article</a></li>
+      <li>💨 <b>Vent</b> : semaine agitée sur les Hauts-de-France, rafales jusqu'à 79 km/h mercredi matin à Calais et 103 km/h vendredi après-midi à Boulogne. Mardi reste la journée la plus calme. <a href="https://actus.meteocity.com/previsions-meteo/hauts-de-france-vent-fort-mercredi-et-vendredi-quelle-journee-choisir-cette-semaine-16498">les prévisions</a></li>
+      <li>🗳️ <b>Présidentielle</b> : avancée aux 11 et 25 avril 2027, elle décale des événements dans la région. Le Paris-Roubaix cherche une nouvelle date, le Trail des Monts des Flandres et la Course du Sucre passent au 18 avril. <a href="https://france3-regions.franceinfo.fr/hauts-de-france/nord-pas-calais/changement-des-dates-de-l-election-presidentielle-quels-evenements-decales-dans-le-nord-et-le-pas-de-calais-3472010.html">l'article</a></li>
+      <li>🎮 <b>Soldes Nintendo</b> : les soldes du Nouvel An sur l'eShop Switch et Switch 2 démarrent aujourd'hui et durent jusqu'au 11 janvier 2027. Bandai Namco fait aussi des prix bas jusqu'au 4 janvier. <a href="https://www.newsminimalist.com/articles/nintendos-new-year-eshop-sale-discounts-switch-and-switch-2-games-62a3efd4">les soldes</a></li>
+      <li>🧝 <b>Zelda</b> : le remake d'Ocarina of Time reste en tête des ventes de l'eShop Switch 2 pour les fêtes. Prochain jeu Zelda daté : Hyrule Warriors Age of Calamity Definitive Edition, le 25 février 2027. <a href="https://nintendoeverything.com/nintendo-switch-2-eshop-charts-december-27-2026">le classement</a></li>
+      <li>🎤 <b>Direct</b> : Nintendo Direct consacré à Metroid Ravenous le 7 janvier 2027 à 15h, environ 15 minutes. Le jeu sort le 28 janvier sur Switch 2. <a href="https://www.nintendo.com/fr-fr/News/Nintendo-Direct/Dernier-Nintendo-Direct/Nintendo-Direct-698557.html">la page officielle</a></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>📬 Tes mails</h2>
+    <span class="note">📭 Aucun mail important depuis hier, rien à faire</span>
+    <table class="tableau">
+      <tr><th>Boîte</th><th>De</th><th>Objet</th></tr>
+      <tr><td>mickeywillis20</td><td>GitHub</td><td>Code de vérification pour une connexion depuis ton téléphone (automatique, pas urgent)</td></tr>
+      <tr><td>mickeywillis20</td><td>AliExpress</td><td>Pub sur les frais de douane, ignorée</td></tr>
+      <tr><td>jujuwillis8</td><td>James de Freebuff</td><td>Conseil pour mettre un fichier AGENTS.md dans tes projets, pas urgent</td></tr>
+      <tr><td>hotmail</td><td>—</td><td>Boîte vide depuis hier</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>📅 Ton agenda</h2>
+    <ul>
+      <li><b>Lundi 28 au mercredi 30</b> : rien d'enregistré.</li>
+      <li><b>Jeudi 31 décembre</b> : la Saint-Sylvestre. Rien de noté pour le réveillon, dis-moi si je dois poser quelque chose.</li>
+      <li><b>Vendredi 1er janvier</b> : jour de l'an, et le planning des repas de la semaine à 18h45.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>📝 À faire par projet</h2>
+    <table class="tableau">
+      <tr><th>Projet</th><th>Quand</th><th>À faire</th></tr>
+      <tr><td class="projet">Potager</td><td class="quand">1er janvier</td><td>Récolter topinambours et poireaux, remettre les feuilles mortes</td></tr>
+      <tr><td class="projet">Termux</td><td class="quand">Quand tu veux</td><td>Relancer le tunnel du téléphone pour que freebuff le pilote</td></tr>
+      <tr><td class="projet">Outils maison</td><td class="quand">Cette semaine</td><td>Importer les anciennes sauvegardes dans travaux + entretien et dans jeux du soir</td></tr>
+      <tr><td class="projet">Mails</td><td class="quand">Quand tu as 5 minutes</td><td>Le tri des pubs de jujuwillis8 est en pause, il en reste environ 5 800</td></tr>
+      <tr><td class="projet">Cuisine</td><td class="quand">Avant vendredi</td><td>Me dire si tu fais un repas de fête le 31 et le 1er, pour adapter le planning</td></tr>
+    </table>
+  </section>
+
+  <footer>Bobby · ton journal du matin</footer>
+</div>
+</body>
+</html>
