@@ -2,8 +2,16 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2f6f8f">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Journal du matin">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <title>Mon journal du matin</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
 <style>
   :root {
     --bleu: #2f6f8f;
@@ -78,6 +86,10 @@
   }
   .tableau td { padding: 9px 8px 9px 0; border-bottom: 1px solid #eef5fa; vertical-align: top; }
   .tableau tr:last-child td { border-bottom: 0; }
+  .tableau { table-layout: fixed; }
+  .tableau th, .tableau td { overflow-wrap: anywhere; }
+  .tableau th:first-child, .tableau td:first-child { width: 26%; }
+  .tableau th:nth-child(2), .tableau td:nth-child(2) { width: 24%; }
   .projet { font-weight: 600; color: var(--bleu); white-space: nowrap; }
   .quand { color: var(--doux); white-space: nowrap; }
   .note {
@@ -173,5 +185,12 @@
 
   <footer>Bobby · ton journal du matin</footer>
 </div>
+<script>
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register("./sw.js").catch(function () {});
+    });
+  }
+</script>
 </body>
 </html>
