@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mon journal du matin</title>
+<style>
+  :root {
+    --bleu: #2f6f8f;
+    --bleu-doux: #eaf4fb;
+    --bleu-carte: #f4f9fd;
+    --texte: #23323c;
+    --doux: #5c7384;
+    --bord: #d6e8f3;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 22px 16px 40px;
+    font-family: -apple-system, "Segoe UI", Roboto, Helvetica, sans-serif;
+    color: var(--texte);
+    background: linear-gradient(170deg, #eaf6fd 0%, #f3f9fe 45%, #eef6fb 100%);
+    line-height: 1.5;
+  }
+  .page { max-width: 760px; margin: 0 auto; }
+  header h1 {
+    font-size: 1.7rem;
+    margin: 0;
+    color: var(--bleu);
+    letter-spacing: -0.2px;
+  }
+  header p { margin: 4px 0 18px; color: var(--doux); font-size: 0.95rem; }
+  .tuiles {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 12px;
+    margin-bottom: 22px;
+  }
+  .tuile {
+    background: #ffffff;
+    border: 1px solid var(--bord);
+    border-radius: 18px;
+    padding: 14px 16px;
+    box-shadow: 0 2px 10px rgba(70, 140, 180, 0.08);
+  }
+  .tuile .valeur { font-size: 1.8rem; font-weight: 700; color: var(--bleu); line-height: 1.1; }
+  .tuile .libelle { font-size: 0.85rem; color: var(--doux); margin-top: 4px; }
+  section {
+    background: #ffffff;
+    border: 1px solid var(--bord);
+    border-radius: 20px;
+    padding: 16px 18px 18px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 12px rgba(70, 140, 180, 0.08);
+  }
+  section h2 {
+    font-size: 1.15rem;
+    margin: 0 0 10px;
+    color: var(--bleu);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  ul { margin: 0; padding-left: 4px; list-style: none; }
+  li { padding: 6px 0; border-bottom: 1px solid #eef5fa; }
+  li:last-child { border-bottom: 0; }
+  li b { color: var(--texte); }
+  a { color: var(--bleu); }
+  .tableau { width: 100%; border-collapse: collapse; font-size: 0.93rem; }
+  .tableau th {
+    text-align: left;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--doux);
+    padding: 6px 8px 8px 0;
+    border-bottom: 1px solid var(--bord);
+  }
+  .tableau td { padding: 9px 8px 9px 0; border-bottom: 1px solid #eef5fa; vertical-align: top; }
+  .tableau tr:last-child td { border-bottom: 0; }
+  .projet { font-weight: 600; color: var(--bleu); white-space: nowrap; }
+  .quand { color: var(--doux); white-space: nowrap; }
+  .note {
+    display: inline-block;
+    background: var(--bleu-doux);
+    color: var(--bleu);
+    border-radius: 10px;
+    padding: 5px 10px;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+  }
+  footer { text-align: center; color: var(--doux); font-size: 0.8rem; margin-top: 18px; }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <h1>Mon journal du matin</h1>
+    <p>Mercredi 30 décembre · mis à jour chaque jour à 8h</p>
+  </header>
+
+  <div class="tuiles">
+    <div class="tuile"><div class="valeur">5</div><div class="libelle">Nouvelles du jour</div></div>
+    <div class="tuile"><div class="valeur">2</div><div class="libelle">Mails retenus</div></div>
+    <div class="tuile"><div class="valeur">4</div><div class="libelle">Choses à faire</div></div>
+    <div class="tuile"><div class="valeur">2</div><div class="libelle">Jours avant le rappel potager</div></div>
+  </div>
+
+  <section>
+    <h2>🌤️ Météo à Noeux-les-Mines</h2>
+    <ul>
+      <li><b>Journée grise et douce</b> : 6 à 10 °C, mais de la pluie presque toute la journée.</li>
+      <li><b>Pluie</b> : environ 17 mm au total, continue de 9h à 21h, avec un pic vers 9h et en soirée. Prévoyez le ciré pour les sorties.</li>
+      <li><b>Vent de sud-ouest</b> : jusqu'à 30 km/h.</li>
+      <li><b>Vigilance jaune pluie-inondation</b> dans le Pas-de-Calais aujourd'hui. Les sols sont déjà détrempés, attention aux points bas et aux gouttières.</li>
+      <li><b>À venir</b> : jeudi 31, 3 à 7 °C avec encore de la pluie (8 mm) et du vent ; vendredi 1er, 2 à 6 °C, pluie (11 mm) ; samedi 2, sec mais froid, de 0 à 5 °C avec risque de gel la nuit. Un coup de vent est annoncé sur le Nord pour le Nouvel An.</li>
+      <li><b>Journée courte</b> : soleil de 8h50 à 16h52.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>⭐ À faire aujourd'hui</h2>
+    <ul>
+      <li><b>Pluie toute la journée</b> : mettre le bois à l'abri si ce n'est pas déjà fait, et jeter un œil aux gouttières et aux évacuations avant les 17 mm de la journée.</li>
+      <li><b>Trail de Loisinord</b> : les inscriptions à la course sur la piste de ski ouvrent aujourd'hui, pour une épreuve en avril. À regarder si ça te tente.</li>
+      <li><b>Réveillon demain</b> : me dire si tu fais un repas de fête jeudi 31 et vendredi 1er, pour adapter le planning des repas de vendredi.</li>
+      <li><b>Termux</b> : ranger le jeton GitHub et lancer le pont, puis me dire « regarde le résultat ».</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>☀️ Nouvelles fraîches</h2>
+    <ul>
+      <li>🌧️ <b>Vigilance jaune</b> : le Pas-de-Calais et la Somme sont en vigilance jaune pluie-inondation ce mercredi, avec des orages pour finir 2026 et un vent qui pourrait atteindre 100 km/h pour débuter 2027. <a href="https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQk1BWFJ3YmZaUEwzNXVUU0d1MUpBZG5UdDZDX3V6TXV3N3BGZmxTbmNucTRWcFhzUFRJajQ5SGlOT1c2cjc1V3JjNDMxUlBFQ1hjLWVobFBzdTFITjN5Y3R2U3VlbFVlenFQclBlVGp5OGRrWVczczNSNlRQazN2Z1Q3NEthUEI4djdhQUk0OTBsbFp5QXdaSXVEMXlRQ3U2WVQyVjZCLW9HcnlXX2hsTVlsMDZMNDk3TlpxRXBIZGVFVUYxNGdGX3ZGS2ZCaHJlQXBaMDYxZ2dJVlNwY1lXbGFOTWxWWnA4Um9tY2F0YnBiS0J60gHvAUFVX3lxTE03SG5DZm1uNjBHcVRPZV9mdWNxMHFJVFRra2lKQWpxSzE0al9jWVlLcW5XV0MxbkxZTjM4aHhiMzNjWFh3b09lRHJ0YmZVQUdZdG9HNS1ZNXVEcHBZQ19KX2hDR0lrT05SVlMxa3J2Q0hJbGVOb1haazVRTHRVWGJsZFdWTjdLRkp4N1ljNmYwY1BnQUozYWNuc0RuZ3AtQWF5dkhLVEY3SVVGRnVYVE9ZMDFod0FnME51aVozSGc0OWdBblNuSk1fTlpVeXp5WjJBVF9jLWxsNWZUc0VoZU5SbVZHOWhwOWVqOE84Yzk4">l'article</a></li>
+      <li>🏃 <b>Loisinord</b> : la piste de ski de Nœux-les-Mines va devenir un terrain de trail en avril, et les inscriptions ouvrent ce mercredi. <a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxQREJvdkpuNUw4LUhKeFV4VkNickNhVnFMSlNBb3JaR0p1bG1wc2xjZlZNZ0xoeGRaOTZhb0g2aV9WTXlySmNSLThjQ19yU0RPbkV2UHM2c2F2MDVwRmpaYTVrYzBiNzNyTmJULUstRWZoMG9EMVc0TE9EVWJfNlByU05HSzZtTlZGUmdiRjQ2RWxPdjBwVnUtY3dNa2xFeUR4RlJCVG92SWtGYWJ6eHRfLXR2VVhmMVRCTjJWQlM3a3phUi1DLVE">l'article</a></li>
+      <li>💶 <b>Ce qui change en janvier</b> : thermostat obligatoire dans les logements neufs, hausse du prix du gaz, revalorisation des pensions de retraite. <a href="https://www.franceinfo.fr/economie/pouvoir-achat/thermostat-obligatoire-dans-les-logements-neufs-hausse-du-prix-du-gaz-revalorisation-des-pensions-de-retraite-ce-qui-change-en-janvier_8338436.html">l'article</a></li>
+      <li>🔒 <b>Cyberattaques de fin d'année</b> : les sites de l'Assemblée nationale et des élections législatives ont été piratés cette nuit, et le jeu de voile Virtual Regatta a vu les données de ses joueurs dérobées. <a href="https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-pirates_8349425.html">l'article</a></li>
+      <li>🎮 <b>Nintendo</b> : dans le classement des ventes au Royaume-Uni pour la semaine de Noël, Switch Sports Resort passe devant Zelda. Les soldes du Nouvel An sur l'eShop continuent jusqu'au 11 janvier. <a href="https://nintendoeverything.com/uk-software-sales-chart-for-the-week-ending-december-26-2026-nintendo-switch-sports-resort-takes-the-lead-from-zelda/">le classement</a></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>📬 Tes mails</h2>
+    <span class="note">📭 Rien d'urgent, mais GitHub envoie beaucoup d'échecs de workflow</span>
+    <table class="tableau">
+      <tr><th>Boîte</th><th>De</th><th>Objet</th></tr>
+      <tr><td>mickeywillis20</td><td>GitHub</td><td>Une vingtaine d'échecs de workflow : « Installer le site » sur donjon-dynamique, et « Publier le Donjon Médiéval » sur donjon-medieval-julu. Les deux jeux sont en ligne et répondent, donc ce sont les workflows qui échouent, pas la publication.</td></tr>
+      <tr><td>mickeywillis20</td><td>Instagram, Pinterest</td><td>Suggestions d'abonnements et pubs, à ignorer.</td></tr>
+      <tr><td>jujuwillis8</td><td>eBay, E.Leclerc</td><td>Deux promos, rien à faire.</td></tr>
+      <tr><td>hotmail</td><td>Google</td><td>Récapitulatif de données partagées avec « oh my love » le 29 décembre. À regarder si tu ne vois pas de quoi il s'agit.</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>📅 Ton agenda</h2>
+    <ul>
+      <li><b>Mercredi 30</b> : rien d'enregistré.</li>
+      <li><b>Jeudi 31 décembre</b> : la Saint-Sylvestre. Toujours rien de noté pour le réveillon.</li>
+      <li><b>Vendredi 1er janvier</b> : jour de l'an, et le planning des repas de la semaine à 18h45.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>📝 À faire par projet</h2>
+    <table class="tableau">
+      <tr><th>Projet</th><th>Quand</th><th>À faire</th></tr>
+      <tr><td class="projet">Termux</td><td class="quand">Aujourd'hui</td><td>Ranger le jeton GitHub et lancer le pont, puis me dire « regarde le résultat »</td></tr>
+      <tr><td class="projet">Outils maison</td><td class="quand">Cette semaine</td><td>Essayer Donjon Dynamique et me dire ce que tu en penses</td></tr>
+      <tr><td class="projet">Potager</td><td class="quand">1er janvier</td><td>Récolter topinambours et poireaux, remettre les feuilles mortes</td></tr>
+      <tr><td class="projet">Cuisine</td><td class="quand">Avant vendredi</td><td>Me dire si tu fais un repas de fête le 31 et le 1er, pour le planning des repas</td></tr>
+      <tr><td class="projet">Mails</td><td class="quand">Quand tu as 5 minutes</td><td>Le tri des pubs de jujuwillis8 est en pause, il en reste environ 5 800</td></tr>
+    </table>
+  </section>
+
+  <footer>Bobby · ton journal du matin</footer>
+</div>
+</body>
+</html>
