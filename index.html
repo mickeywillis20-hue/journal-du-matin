@@ -2,16 +2,8 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#2f6f8f">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Journal du matin">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mon journal du matin</title>
-<link rel="manifest" href="./manifest.webmanifest">
-<link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
-<link rel="apple-touch-icon" href="./icons/icon-192.png">
 <style>
   :root {
     --bleu: #2f6f8f;
@@ -86,10 +78,6 @@
   }
   .tableau td { padding: 9px 8px 9px 0; border-bottom: 1px solid #eef5fa; vertical-align: top; }
   .tableau tr:last-child td { border-bottom: 0; }
-  .tableau { table-layout: fixed; }
-  .tableau th, .tableau td { overflow-wrap: anywhere; }
-  .tableau th:first-child, .tableau td:first-child { width: 26%; }
-  .tableau th:nth-child(2), .tableau td:nth-child(2) { width: 24%; }
   .projet { font-weight: 600; color: var(--bleu); white-space: nowrap; }
   .quand { color: var(--doux); white-space: nowrap; }
   .note {
@@ -108,24 +96,24 @@
 <div class="page">
   <header>
     <h1>Mon journal du matin</h1>
-    <p>Mardi 29 décembre · mis à jour chaque jour à 8h</p>
+    <p>Mercredi 30 décembre · mis à jour chaque jour à 8h</p>
   </header>
 
   <div class="tuiles">
-    <div class="tuile"><div class="valeur">6</div><div class="libelle">Nouvelles du jour</div></div>
-    <div class="tuile"><div class="valeur">0</div><div class="libelle">Mails retenus</div></div>
-    <div class="tuile"><div class="valeur">3</div><div class="libelle">Choses à faire</div></div>
-    <div class="tuile"><div class="valeur">3</div><div class="libelle">Jours avant le 1er rappel potager</div></div>
+    <div class="tuile"><div class="valeur">5</div><div class="libelle">Nouvelles du jour</div></div>
+    <div class="tuile"><div class="valeur">2</div><div class="libelle">Mails retenus</div></div>
+    <div class="tuile"><div class="valeur">4</div><div class="libelle">Choses à faire</div></div>
+    <div class="tuile"><div class="valeur">2</div><div class="libelle">Jours avant le rappel potager</div></div>
   </div>
 
   <section>
     <h2>🌤️ Météo à Noeux-les-Mines</h2>
     <ul>
-      <li><b>Gris et doux</b> : 6 à 10 °C, ciel couvert toute la journée, avec quelques brumes le matin.</li>
-      <li><b>Bruine</b> : quelques gouttes par moments dans la journée, puis de la pluie faible en soirée, 1 à 3 mm au total.</li>
-      <li><b>Vent de sud-ouest</b> : 20 à 25 km/h, rafales jusqu'à 55 km/h dans l'après-midi.</li>
-      <li><b>Gel</b> : aucun risque aujourd'hui, la nuit reste à 6 °C.</li>
-      <li><b>À venir</b> : mercredi bien pluvieux (8 mm) et jeudi encore plus (12 mm). Le froid arrive ensuite : 2 à 6 °C jeudi, 1 à 6 °C vendredi, et des minimales autour de 0 °C le week-end avec peut-être des flocons.</li>
+      <li><b>Journée grise et douce</b> : 6 à 10 °C, mais de la pluie presque toute la journée.</li>
+      <li><b>Pluie</b> : environ 17 mm au total, continue de 9h à 21h, avec un pic vers 9h et en soirée. Prévoyez le ciré pour les sorties.</li>
+      <li><b>Vent de sud-ouest</b> : jusqu'à 30 km/h.</li>
+      <li><b>Vigilance jaune pluie-inondation</b> dans le Pas-de-Calais aujourd'hui. Les sols sont déjà détrempés, attention aux points bas et aux gouttières.</li>
+      <li><b>À venir</b> : jeudi 31, 3 à 7 °C avec encore de la pluie (8 mm) et du vent ; vendredi 1er, 2 à 6 °C, pluie (11 mm) ; samedi 2, sec mais froid, de 0 à 5 °C avec risque de gel la nuit. Un coup de vent est annoncé sur le Nord pour le Nouvel An.</li>
       <li><b>Journée courte</b> : soleil de 8h50 à 16h52.</li>
     </ul>
   </section>
@@ -133,39 +121,40 @@
   <section>
     <h2>⭐ À faire aujourd'hui</h2>
     <ul>
-      <li><b>Bois</b> : rentrer ce qui reste dehors aujourd'hui. Mercredi et jeudi annoncent 20 mm de pluie à eux deux.</li>
-      <li><b>Termux</b> : ranger le jeton GitHub puis lancer le pont (<b>python pont.py</b>). L'essai batterie est déjà dedans, je lirai le résultat.</li>
-      <li><b>Rien d'autre d'obligatoire</b> : l'agenda est vide, c'est une journée tranquille.</li>
+      <li><b>Pluie toute la journée</b> : mettre le bois à l'abri si ce n'est pas déjà fait, et jeter un œil aux gouttières et aux évacuations avant les 17 mm de la journée.</li>
+      <li><b>Trail de Loisinord</b> : les inscriptions à la course sur la piste de ski ouvrent aujourd'hui, pour une épreuve en avril. À regarder si ça te tente.</li>
+      <li><b>Réveillon demain</b> : me dire si tu fais un repas de fête jeudi 31 et vendredi 1er, pour adapter le planning des repas de vendredi.</li>
+      <li><b>Termux</b> : ranger le jeton GitHub et lancer le pont, puis me dire « regarde le résultat ».</li>
     </ul>
   </section>
 
   <section>
     <h2>☀️ Nouvelles fraîches</h2>
     <ul>
-      <li>❄️ <b>Froid</b> : environ 10 °C de perdus d'ici le week-end dans le Nord et le Pas-de-Calais, avec des températures négatives et peut-être les premiers flocons début 2027. <a href="https://actu.fr/meteo/meteo-10c-de-perdus-dici-la-fin-de-la-semaine-le-froid-de-retour-et-peut-etre-la-neige-dans-le-nord-pas-de-calais_65224146.html">l'article</a></li>
-      <li>🔥 <b>Incendie à Hinges</b> : une maison de la rue des Fusillés a brûlé cette nuit. Deux femmes de 78 et 70 ans sont sorties seules et ont été emmenées à l'hôpital de Béthune après avoir respiré des fumées. Les pompiers de Nœux étaient sur place. <a href="https://www.horizonactu.fr/actualite-51049-pres-de-bethune-une-maison-totalement-embrasee-dans-un-incendie-deux-femmes-transportees-a-l-hopital">l'article</a></li>
-      <li>⚽ <b>RC Lens</b> : reprise de l'entraînement cet après-midi après la trêve. Les Sang et Or reçoivent le PSG dimanche, conférence de presse samedi à 13h15. <a href="https://www.horizonactu.fr/actualite-51048-jour-de-reprise-pour-le-rc-lens">l'article</a></li>
-      <li>🏡 <b>Airbnb</b> : le Pas-de-Calais est 4e des départements ruraux les plus recherchés pour le réveillon, avec 31 % de recherches en plus. <a href="https://actu.fr/loisirs-culture/nouvel-an-2027-les-destinations-rurales-bondissent-sur-airbnb-le-pas-de-calais-tres-bien-classe-dans-le-top-10_65227806.html">l'article</a></li>
-      <li>🎮 <b>Soldes eShop</b> : les soldes du Nouvel An ont commencé hier sur Switch et Switch 2, jusqu'au 11 janvier 2027, jusqu'à 85 % de réduction sur certains jeux. <a href="https://games.gg/fr/news/nintendo-eshop-les-soldes-du-nouvel-an-du-28-d%C3%A9cembre-au-11-janvier">les soldes</a></li>
-      <li>🧝 <b>Zelda</b> : le remake d'Ocarina of Time reste n°1 des ventes de l'eShop Switch 2 pour les fêtes. Une rumeur parle d'un DLC « Master Quest » autour de la sortie du film, rien d'annoncé. <a href="https://nintendoeverything.com/nintendo-switch-2-eshop-charts-december-27-2026">le classement</a></li>
+      <li>🌧️ <b>Vigilance jaune</b> : le Pas-de-Calais et la Somme sont en vigilance jaune pluie-inondation ce mercredi, avec des orages pour finir 2026 et un vent qui pourrait atteindre 100 km/h pour débuter 2027. <a href="https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQk1BWFJ3YmZaUEwzNXVUU0d1MUpBZG5UdDZDX3V6TXV3N3BGZmxTbmNucTRWcFhzUFRJajQ5SGlOT1c2cjc1V3JjNDMxUlBFQ1hjLWVobFBzdTFITjN5Y3R2U3VlbFVlenFQclBlVGp5OGRrWVczczNSNlRQazN2Z1Q3NEthUEI4djdhQUk0OTBsbFp5QXdaSXVEMXlRQ3U2WVQyVjZCLW9HcnlXX2hsTVlsMDZMNDk3TlpxRXBIZGVFVUYxNGdGX3ZGS2ZCaHJlQXBaMDYxZ2dJVlNwY1lXbGFOTWxWWnA4Um9tY2F0YnBiS0J60gHvAUFVX3lxTE03SG5DZm1uNjBHcVRPZV9mdWNxMHFJVFRra2lKQWpxSzE0al9jWVlLcW5XV0MxbkxZTjM4aHhiMzNjWFh3b09lRHJ0YmZVQUdZdG9HNS1ZNXVEcHBZQ19KX2hDR0lrT05SVlMxa3J2Q0hJbGVOb1haazVRTHRVWGJsZFdWTjdLRkp4N1ljNmYwY1BnQUozYWNuc0RuZ3AtQWF5dkhLVEY3SVVGRnVYVE9ZMDFod0FnME51aVozSGc0OWdBblNuSk1fTlpVeXp5WjJBVF9jLWxsNWZUc0VoZU5SbVZHOWhwOWVqOE84Yzk4">l'article</a></li>
+      <li>🏃 <b>Loisinord</b> : la piste de ski de Nœux-les-Mines va devenir un terrain de trail en avril, et les inscriptions ouvrent ce mercredi. <a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxQREJvdkpuNUw4LUhKeFV4VkNickNhVnFMSlNBb3JaR0p1bG1wc2xjZlZNZ0xoeGRaOTZhb0g2aV9WTXlySmNSLThjQ19yU0RPbkV2UHM2c2F2MDVwRmpaYTVrYzBiNzNyTmJULUstRWZoMG9EMVc0TE9EVWJfNlByU05HSzZtTlZGUmdiRjQ2RWxPdjBwVnUtY3dNa2xFeUR4RlJCVG92SWtGYWJ6eHRfLXR2VVhmMVRCTjJWQlM3a3phUi1DLVE">l'article</a></li>
+      <li>💶 <b>Ce qui change en janvier</b> : thermostat obligatoire dans les logements neufs, hausse du prix du gaz, revalorisation des pensions de retraite. <a href="https://www.franceinfo.fr/economie/pouvoir-achat/thermostat-obligatoire-dans-les-logements-neufs-hausse-du-prix-du-gaz-revalorisation-des-pensions-de-retraite-ce-qui-change-en-janvier_8338436.html">l'article</a></li>
+      <li>🔒 <b>Cyberattaques de fin d'année</b> : les sites de l'Assemblée nationale et des élections législatives ont été piratés cette nuit, et le jeu de voile Virtual Regatta a vu les données de ses joueurs dérobées. <a href="https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-pirates_8349425.html">l'article</a></li>
+      <li>🎮 <b>Nintendo</b> : dans le classement des ventes au Royaume-Uni pour la semaine de Noël, Switch Sports Resort passe devant Zelda. Les soldes du Nouvel An sur l'eShop continuent jusqu'au 11 janvier. <a href="https://nintendoeverything.com/uk-software-sales-chart-for-the-week-ending-december-26-2026-nintendo-switch-sports-resort-takes-the-lead-from-zelda/">le classement</a></li>
     </ul>
   </section>
 
   <section>
     <h2>📬 Tes mails</h2>
-    <span class="note">📭 Rien d'important, aucune urgence</span>
+    <span class="note">📭 Rien d'urgent, mais GitHub envoie beaucoup d'échecs de workflow</span>
     <table class="tableau">
       <tr><th>Boîte</th><th>De</th><th>Objet</th></tr>
-      <tr><td>mickeywillis20</td><td>—</td><td>Aucun nouveau mail depuis hier</td></tr>
-      <tr><td>jujuwillis8</td><td>Facebook</td><td>11 notifications (Mel et d'autres), rien à faire</td></tr>
-      <tr><td>hotmail</td><td>—</td><td>Boîte vide depuis hier</td></tr>
+      <tr><td>mickeywillis20</td><td>GitHub</td><td>Une vingtaine d'échecs de workflow : « Installer le site » sur donjon-dynamique, et « Publier le Donjon Médiéval » sur donjon-medieval-julu. Les deux jeux sont en ligne et répondent, donc ce sont les workflows qui échouent, pas la publication.</td></tr>
+      <tr><td>mickeywillis20</td><td>Instagram, Pinterest</td><td>Suggestions d'abonnements et pubs, à ignorer.</td></tr>
+      <tr><td>jujuwillis8</td><td>eBay, E.Leclerc</td><td>Deux promos, rien à faire.</td></tr>
+      <tr><td>hotmail</td><td>Google</td><td>Récapitulatif de données partagées avec « oh my love » le 29 décembre. À regarder si tu ne vois pas de quoi il s'agit.</td></tr>
     </table>
   </section>
 
   <section>
     <h2>📅 Ton agenda</h2>
     <ul>
-      <li><b>Mardi 29 et mercredi 30</b> : rien d'enregistré.</li>
+      <li><b>Mercredi 30</b> : rien d'enregistré.</li>
       <li><b>Jeudi 31 décembre</b> : la Saint-Sylvestre. Toujours rien de noté pour le réveillon.</li>
       <li><b>Vendredi 1er janvier</b> : jour de l'an, et le planning des repas de la semaine à 18h45.</li>
     </ul>
@@ -176,21 +165,14 @@
     <table class="tableau">
       <tr><th>Projet</th><th>Quand</th><th>À faire</th></tr>
       <tr><td class="projet">Termux</td><td class="quand">Aujourd'hui</td><td>Ranger le jeton GitHub et lancer le pont, puis me dire « regarde le résultat »</td></tr>
+      <tr><td class="projet">Outils maison</td><td class="quand">Cette semaine</td><td>Essayer Donjon Dynamique et me dire ce que tu en penses</td></tr>
       <tr><td class="projet">Potager</td><td class="quand">1er janvier</td><td>Récolter topinambours et poireaux, remettre les feuilles mortes</td></tr>
-      <tr><td class="projet">Outils maison</td><td class="quand">Cette semaine</td><td>Importer les anciennes sauvegardes dans travaux + entretien et dans jeux du soir</td></tr>
-      <tr><td class="projet">Cuisine</td><td class="quand">Avant vendredi</td><td>Me dire si tu fais un repas de fête le 31 et le 1er, pour adapter le planning</td></tr>
+      <tr><td class="projet">Cuisine</td><td class="quand">Avant vendredi</td><td>Me dire si tu fais un repas de fête le 31 et le 1er, pour le planning des repas</td></tr>
       <tr><td class="projet">Mails</td><td class="quand">Quand tu as 5 minutes</td><td>Le tri des pubs de jujuwillis8 est en pause, il en reste environ 5 800</td></tr>
     </table>
   </section>
 
   <footer>Bobby · ton journal du matin</footer>
 </div>
-<script>
-  if ("serviceWorker" in navigator) {
-    window.addEventListener("load", function () {
-      navigator.serviceWorker.register("./sw.js").catch(function () {});
-    });
-  }
-</script>
 </body>
 </html>
