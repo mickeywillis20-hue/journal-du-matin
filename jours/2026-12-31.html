@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mon journal du matin</title>
+<style>
+  :root {
+    --bleu: #2f6f8f;
+    --bleu-doux: #eaf4fb;
+    --bleu-carte: #f4f9fd;
+    --texte: #23323c;
+    --doux: #5c7384;
+    --bord: #d6e8f3;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 22px 16px 40px;
+    font-family: -apple-system, "Segoe UI", Roboto, Helvetica, sans-serif;
+    color: var(--texte);
+    background: linear-gradient(170deg, #eaf6fd 0%, #f3f9fe 45%, #eef6fb 100%);
+    line-height: 1.5;
+  }
+  .page { max-width: 760px; margin: 0 auto; }
+  header h1 {
+    font-size: 1.7rem;
+    margin: 0;
+    color: var(--bleu);
+    letter-spacing: -0.2px;
+  }
+  header p { margin: 4px 0 18px; color: var(--doux); font-size: 0.95rem; }
+  .tuiles {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 12px;
+    margin-bottom: 22px;
+  }
+  .tuile {
+    background: #ffffff;
+    border: 1px solid var(--bord);
+    border-radius: 18px;
+    padding: 14px 16px;
+    box-shadow: 0 2px 10px rgba(70, 140, 180, 0.08);
+  }
+  .tuile .valeur { font-size: 1.8rem; font-weight: 700; color: var(--bleu); line-height: 1.1; }
+  .tuile .libelle { font-size: 0.85rem; color: var(--doux); margin-top: 4px; }
+  section {
+    background: #ffffff;
+    border: 1px solid var(--bord);
+    border-radius: 20px;
+    padding: 16px 18px 18px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 12px rgba(70, 140, 180, 0.08);
+  }
+  section h2 {
+    font-size: 1.15rem;
+    margin: 0 0 10px;
+    color: var(--bleu);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  ul { margin: 0; padding-left: 4px; list-style: none; }
+  li { padding: 6px 0; border-bottom: 1px solid #eef5fa; }
+  li:last-child { border-bottom: 0; }
+  li b { color: var(--texte); }
+  a { color: var(--bleu); }
+  .tableau { width: 100%; border-collapse: collapse; font-size: 0.93rem; }
+  .tableau th {
+    text-align: left;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--doux);
+    padding: 6px 8px 8px 0;
+    border-bottom: 1px solid var(--bord);
+  }
+  .tableau td { padding: 9px 8px 9px 0; border-bottom: 1px solid #eef5fa; vertical-align: top; }
+  .tableau tr:last-child td { border-bottom: 0; }
+  .projet { font-weight: 600; color: var(--bleu); white-space: nowrap; }
+  .quand { color: var(--doux); white-space: nowrap; }
+  .note {
+    display: inline-block;
+    background: var(--bleu-doux);
+    color: var(--bleu);
+    border-radius: 10px;
+    padding: 5px 10px;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+  }
+  footer { text-align: center; color: var(--doux); font-size: 0.8rem; margin-top: 18px; }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <h1>Mon journal du matin</h1>
+    <p>Jeudi 31 décembre · mis à jour chaque jour à 8h</p>
+  </header>
+
+  <div class="tuiles">
+    <div class="tuile"><div class="valeur">5</div><div class="libelle">Nouvelles du jour</div></div>
+    <div class="tuile"><div class="valeur">2</div><div class="libelle">Mails retenus</div></div>
+    <div class="tuile"><div class="valeur">4</div><div class="libelle">Choses à faire</div></div>
+    <div class="tuile"><div class="valeur">1</div><div class="libelle">Jour avant le rappel potager</div></div>
+  </div>
+
+  <section>
+    <h2>🌤️ Météo à Noeux-les-Mines</h2>
+    <ul>
+      <li><b>Journée fraîche et humide</b> : 4 à 8 °C, avec des averses et de la pluie par moments.</li>
+      <li><b>Pluie</b> : environ 8 mm sur la journée, surtout en fin de matinée et en début d'après-midi. Quelques éclaircies possibles en soirée.</li>
+      <li><b>Vent de sud-ouest</b> : 25 à 30 km/h, avec des rafales autour de 50 km/h.</li>
+      <li><b>Vigilance jaune</b> dans le Pas-de-Calais : pluie-inondation jusqu'à midi, orages de 10h à 16h, et crues. La Liane et la Hem restent sous surveillance.</li>
+      <li><b>Nuit du réveillon</b> : le vent se calme un peu, 4 à 5 °C, restant sec la plupart du temps.</li>
+      <li><b>Demain, 1er janvier</b> : tempête Eric. 3 à 7 °C, environ 15 mm de pluie et surtout des rafales de 70 à 80 km/h. À préparer aujourd'hui.</li>
+      <li><b>Ce week-end</b> : samedi 1 à 6 °C avec quelques gouttes, dimanche 0 à 6 °C avec risque de gel la nuit.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>⭐ À faire aujourd'hui</h2>
+    <ul>
+      <li><b>Avant la tempête de demain</b> : rentrer ou fixer ce qui peut s'envoler (bacs, tuteurs, couvercles de compost, jouets), et mettre le bois à l'abri. Rafales de 70 à 80 km/h annoncées pour le 1er.</li>
+      <li><b>Bois</b> : en profiter aujourd'hui pour rentrer une bonne réserve près de la maison, demain sera mouillé et venteux.</li>
+      <li><b>Réveillon ce soir</b> : me dire si tu fais un repas de fête ce soir et demain, pour adapter le planning des repas de vendredi 18h45.</li>
+      <li><b>Soldes eShop</b> : une partie des promos se termine ce soir à 23h59, dont The Talos Principle à 2,49 € et GRIS à 2,49 €.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>☀️ Nouvelles fraîches</h2>
+    <ul>
+      <li>🌀 <b>Tempête Eric pour le 1er janvier</b> : six départements passent en vigilance orange, dont le Finistère, les Côtes-d'Armor et la Manche pour le vent. Des rafales de 90 à 110 km/h sont attendues dans les terres au nord d'une ligne Bordeaux-Lyon, jusqu'à 130 km/h sur les côtes bretonnes et normandes. Des trains sont déjà supprimés. <a href="https://www.france24.com/fr/info-en-continu/20261231-la-temp%C3%AAte-eric-attendue-vendredi-des-trains-d%C3%A9j%C3%A0-supprim%C3%A9s">l'article</a></li>
+      <li>🌧️ <b>Pas-de-Calais</b> : vigilance jaune aujourd'hui pour pluie-inondation, orages et crues. La Liane, la Hem et la Lys amont restent surveillées, avec des débordements possibles. <a href="https://actus.meteocity.com/alerte/france-3017382/2026-12-31/pluie-inondation-la-manche-le-pas-de-calais-et-la-seine-maritime-en-jaune">le bulletin</a></li>
+      <li>🎮 <b>Metroid Ravenous</b> : Nintendo diffusera un Direct dédié le jeudi 7 janvier à 15h, heure de Paris, sur YouTube, pour environ 15 minutes. Le jeu sort le 28 janvier sur Switch 2, avec deux amiibo. <a href="https://www.palais-des-goodies.fr/blog/nintendo/metroid-ravenous-direct-7-janvier-2027.html">les détails</a></li>
+      <li>🕹️ <b>Début 2027 sur Switch 2</b> : neuf jeux inédits seraient déjà au calendrier entre le 28 janvier et le 27 avril, dont Tomb Raider: Legacy of Atlantis le 12 février et Kirby and the World Beyond le 4 mars. <a href="https://cultinfos.com/buzz/1679184-nintendo-switch-2-neuf-sorties-debut-2027">l'article</a></li>
+      <li>💶 <b>eShop</b> : les soldes d'hiver continuent jusqu'au 11 janvier, avec près de 2 700 jeux à 3 € ou moins, dont plusieurs très bons titres. <a href="https://pro-gamer.fr/soldes-eshop-switch-moins-3-euros">la sélection</a></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>📬 Tes mails</h2>
+    <span class="note">📭 Rien d'urgent. GitHub signale encore des workflows en échec</span>
+    <table class="tableau">
+      <tr><th>Boîte</th><th>De</th><th>Objet</th></tr>
+      <tr><td>mickeywillis20</td><td>GitHub</td><td>Plusieurs échecs de « Compiler l'APK » sur outils-maison-ia-locale hier matin, et « maj-v6 » du Donjon Dynamique en échec à 12h17. À vérifier si la dernière version du jeu s'est bien publiée.</td></tr>
+      <tr><td>mickeywillis20</td><td>Antoine · SaaS Builder, Flikk, Pinterest, Instagram</td><td>Pubs et relances, à ignorer. Les mails d'Antoine et de Flikk sont conservés comme tu l'as demandé.</td></tr>
+      <tr><td>jujuwillis8</td><td>eBay, E.Leclerc, Facebook</td><td>Deux promos et une suggestion d'amie, rien à faire.</td></tr>
+      <tr><td>hotmail</td><td>Duolingo, Google</td><td>Relance Duolingo, et le rappel Google du partage de données avec « oh my love » le 29 décembre.</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>📅 Ton agenda</h2>
+    <ul>
+      <li><b>Jeudi 31 décembre</b> : la Saint-Sylvestre. Toujours rien de noté pour le réveillon.</li>
+      <li><b>Vendredi 1er janvier</b> : jour de l'an, et le planning des repas de la semaine à 18h45.</li>
+      <li><b>Samedi 2 et dimanche 3 janvier</b> : rien d'enregistré.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>📝 À faire par projet</h2>
+    <table class="tableau">
+      <tr><th>Projet</th><th>Quand</th><th>À faire</th></tr>
+      <tr><td class="projet">IA locale</td><td class="quand">Aujourd'hui</td><td>Installer l'APK sur le téléphone et me dire si ça marche. Le lien est dans notre discussion.</td></tr>
+      <tr><td class="projet">Donjon</td><td class="quand">Ce week-end</td><td>Essayer le mode « Tester la carte » de la v7, et me dire ce que tu en penses</td></tr>
+      <tr><td class="projet">Potager</td><td class="quand">Demain</td><td>1er janvier : récolter topinambours et poireaux, remettre les feuilles mortes</td></tr>
+      <tr><td class="projet">Cuisine</td><td class="quand">Avant vendredi 18h45</td><td>Me dire si tu fais un repas de fête le 31 et le 1er, pour le planning des repas</td></tr>
+      <tr><td class="projet">Maison</td><td class="quand">Aujourd'hui</td><td>Ranger le jardin et sécuriser ce qui s'envole avant la tempête Eric de demain</td></tr>
+      <tr><td class="projet">Mails</td><td class="quand">Quand tu as 5 minutes</td><td>Le tri des pubs de jujuwillis8 est en pause, il en reste environ 5 800</td></tr>
+    </table>
+  </section>
+
+  <footer>Bobby · ton journal du matin</footer>
+</div>
+</body>
+</html>
