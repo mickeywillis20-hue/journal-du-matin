@@ -1,1 +1,183 @@
-PLACEHOLDER
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mon journal du matin</title>
+<style>
+  :root {
+    --bleu: #2f6f8f;
+    --bleu-doux: #eaf4fb;
+    --bleu-carte: #f4f9fd;
+    --texte: #23323c;
+    --doux: #5c7384;
+    --bord: #d6e8f3;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 22px 16px 40px;
+    font-family: -apple-system, "Segoe UI", Roboto, Helvetica, sans-serif;
+    color: var(--texte);
+    background: linear-gradient(170deg, #eaf6fd 0%, #f3f9fe 45%, #eef6fb 100%);
+    line-height: 1.5;
+  }
+  .page { max-width: 760px; margin: 0 auto; }
+  header h1 {
+    font-size: 1.7rem;
+    margin: 0;
+    color: var(--bleu);
+    letter-spacing: -0.2px;
+  }
+  header p { margin: 4px 0 18px; color: var(--doux); font-size: 0.95rem; }
+  .tuiles {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 12px;
+    margin-bottom: 22px;
+  }
+  .tuile {
+    background: #ffffff;
+    border: 1px solid var(--bord);
+    border-radius: 18px;
+    padding: 14px 16px;
+    box-shadow: 0 2px 10px rgba(70, 140, 180, 0.08);
+  }
+  .tuile .valeur { font-size: 1.8rem; font-weight: 700; color: var(--bleu); line-height: 1.1; }
+  .tuile .libelle { font-size: 0.85rem; color: var(--doux); margin-top: 4px; }
+  section {
+    background: #ffffff;
+    border: 1px solid var(--bord);
+    border-radius: 20px;
+    padding: 16px 18px 18px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 12px rgba(70, 140, 180, 0.08);
+  }
+  section h2 {
+    font-size: 1.15rem;
+    margin: 0 0 10px;
+    color: var(--bleu);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  ul { margin: 0; padding-left: 4px; list-style: none; }
+  li { padding: 6px 0; border-bottom: 1px solid #eef5fa; }
+  li:last-child { border-bottom: 0; }
+  li b { color: var(--texte); }
+  a { color: var(--bleu); }
+  .tableau { width: 100%; border-collapse: collapse; font-size: 0.93rem; }
+  .tableau th {
+    text-align: left;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--doux);
+    padding: 6px 8px 8px 0;
+    border-bottom: 1px solid var(--bord);
+  }
+  .tableau td { padding: 9px 8px 9px 0; border-bottom: 1px solid #eef5fa; vertical-align: top; }
+  .tableau tr:last-child td { border-bottom: 0; }
+  .projet { font-weight: 600; color: var(--bleu); white-space: nowrap; }
+  .quand { color: var(--doux); white-space: nowrap; }
+  .note {
+    display: inline-block;
+    background: var(--bleu-doux);
+    color: var(--bleu);
+    border-radius: 10px;
+    padding: 5px 10px;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+  }
+  footer { text-align: center; color: var(--doux); font-size: 0.8rem; margin-top: 18px; }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <h1>Mon journal du matin</h1>
+    <p>Samedi 2 janvier · mis à jour chaque jour à 8h</p>
+  </header>
+
+  <div class="tuiles">
+    <div class="tuile"><div class="valeur">5</div><div class="libelle">Nouvelles du jour</div></div>
+    <div class="tuile"><div class="valeur">2</div><div class="libelle">Mails retenus</div></div>
+    <div class="tuile"><div class="valeur">4</div><div class="libelle">Choses à faire</div></div>
+    <div class="tuile"><div class="valeur">13 j</div><div class="libelle">Prochain rappel potager</div></div>
+  </div>
+
+  <section>
+    <h2>🌤️ Météo à Noeux-les-Mines</h2>
+    <ul>
+      <li><b>Ce samedi</b> : 0 à 6 °C, ciel couvert avec quelques éclaircies l'après-midi. Ressenti froid le matin, autour de -3 °C.</li>
+      <li><b>Pluie</b> : presque rien, un peu de bruine possible, moins de 1 mm.</li>
+      <li><b>Vent</b> : faible, 15 à 25 km/h de secteur ouest. La tempête Eric est finie, les rafales restent sous 50 km/h.</li>
+      <li><b>Gel</b> : sols froids cette nuit et demain matin, jusqu'à -1 °C. Pense aux plantes sensibles et à l'eau dehors.</li>
+      <li><b>Dimanche 3</b> : 0 à 5 °C, averses de pluie et neige mêlées l'après-midi. Un saupoudrage de 1 à 3 cm n'est pas exclu dans les terres, surtout près d'Arras.</li>
+      <li><b>Lundi 4</b> : giboulées, averses de neige possibles, vent qui remonte à 60 km/h en rafales.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>⭐ À faire aujourd'hui</h2>
+    <ul>
+      <li><b>Tour du jardin</b> : après la tempête, regarder les bacs, les tuteurs et le compost. Remettre les feuilles mortes parties au vent.</li>
+      <li><b>Courses de la semaine</b> : le planning du 4 au 10 janvier est prêt dans le chat cuisine, avec la liste rangée par rayon. Le samedi est le bon jour pour les faire.</li>
+      <li><b>Avant la nuit</b> : rentrer ou couvrir ce qui craint le gel, les nuitées descendent à -1 °C et la neige arrive dimanche.</li>
+      <li><b>Potager</b> : rien de prévu aujourd'hui. Prochain rappel le 15 janvier, pour acheter graines et bulbilles.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>☀️ Nouvelles fraîches</h2>
+    <ul>
+      <li>🌬️ <b>Eric s'en va</b> : la tempête a filé vers l'Allemagne. Les rafales sont retombées sous 50 km/h dans la région, avec des pointes relevées à 100 km/h au Gris-Nez et 77 km/h à Cambrai. <a href="http://meteo-npdc.fr/actualites">le point météo</a></li>
+      <li>❄️ <b>Neige dimanche soir</b> : un petit saupoudrage de 1 à 3 cm est possible dans les terres du Pas-de-Calais, avec un degré de trop sur la côte. À surveiller pour lundi matin. <a href="https://actu.fr/meteo/tempete-eric-premiers-flocons-de-neige-a-quoi-sattendre-dans-le-nord-pas-de-calais-pour-les-premiers-jours-de-2027_65234411.html">les détails</a></li>
+      <li>🎮 <b>Les jeux Switch 2 de 2027</b> : Metroid Ravenous le 28 janvier, Tomb Raider Legacy of Atlantis le 12 février, Kirby and the World Beyond le 4 mars, 007 First Light le 18 mars et Spyro le 2 avril. <a href="https://pro-gamer.fr/nintendo-switch-2-jeux-janvier-2027">le calendrier de janvier</a></li>
+      <li>💶 <b>Switch 2 en promo</b> : la console passe à 432 € au lieu de 499,99 € sur Amazon, version avec batterie remplaçable. <a href="https://www.ouest-france.fr/shopping/jeux-video/cest-confirme-a-un-prix-record-la-nintendo-switch-2-defie-les-soldes-dhiver-2027-sur-amazon-ce-samedi-2-janvier-2027-76ed0f5a-0462-11f2-9efb-48a3d252f214">l'offre</a></li>
+      <li>🎈 <b>Sorties du samedi</b> : expos, ciné-concert, réalité virtuelle et spectacles à Lille et dans les environs pour ce week-end. <a href="https://actu.fr/loisirs-culture/expos-marches-de-noel-cine-concert-vr-spectacle-que-faire-samedi-2-janvier-2027-a-lille-et-environs_65239695.html">le programme</a></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>📬 Tes mails</h2>
+    <span class="note">🛒 Commande E.Leclerc n°26127445 : créneau de retrait toujours à vérifier</span>
+    <table class="tableau">
+      <tr><th>Boîte</th><th>De</th><th>Objet</th></tr>
+      <tr><td>jujuwillis8</td><td>E.Leclerc Drive Noeux-les-Mines</td><td>Les vœux du centre pour 2027. Rien à faire, c'est un message automatique.</td></tr>
+      <tr><td>mickeywillis20</td><td>Antoine · SaaS Builder</td><td>« Pas de tuto aujourd'hui. Juste merci. » Conservé comme demandé.</td></tr>
+      <tr><td>mickeywillis20</td><td>AliExpress, Netflix</td><td>Pubs du jour, à ignorer.</td></tr>
+      <tr><td>jujuwillis8</td><td>Facebook</td><td>Notification de 12 activités, rien à faire.</td></tr>
+      <tr><td>hotmail</td><td>Google, Nintendo</td><td>Récap de connexion à Cults et vœux de Nintendo. Rien à faire.</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>📅 Ton agenda</h2>
+    <ul>
+      <li><b>Samedi 2 et dimanche 3 janvier</b> : rien d'enregistré.</li>
+      <li><b>Lundi 4 janvier</b> : rien d'enregistré, reprise du travail.</li>
+      <li><b>Mardi 5 janvier</b> : rien d'enregistré. À noter, rafales jusqu'à 70 km/h annoncées.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>📝 À faire par projet</h2>
+    <table class="tableau">
+      <tr><th>Projet</th><th>Quand</th><th>À faire</th></tr>
+      <tr><td class="projet">Cuisine</td><td class="quand">Ce week-end</td><td>Lire le planning du 4 au 10 janvier et faire les courses avec la liste semaine 3</td></tr>
+      <tr><td class="projet">Potager</td><td class="quand">15 janvier</td><td>Acheter les graines et les bulbilles 2027</td></tr>
+      <tr><td class="projet">Planning repas</td><td class="quand">Quand tu veux</td><td>Ouvrir l'appli deux fois en ligne pour installer la v48, puis me dire si les recettes en bocal sont bien à part</td></tr>
+      <tr><td class="projet">IA locale</td><td class="quand">Quand tu veux</td><td>Installer l'APK et tester le serveur avec l'adresse Tailscale et le port fixe</td></tr>
+      <tr><td class="projet">Termux</td><td class="quand">En attente</td><td>Lancer python pont.py, avec le jeton rangé dans ~/.termux-controle-github</td></tr>
+      <tr><td class="projet">Donjon</td><td class="quand">Ce week-end</td><td>Essayer le mode « Tester la carte » de la v7</td></tr>
+      <tr><td class="projet">Outils maison</td><td class="quand">Quand tu veux</td><td>Je peux brancher 34 skills pour rendre tes applis installables et utilisables hors ligne</td></tr>
+      <tr><td class="projet">GitHub</td><td class="quand">Quand tu as 5 minutes</td><td>Plusieurs workflows en échec (Compiler l'APK, maj-v6 du Donjon), mais les sites répondent</td></tr>
+      <tr><td class="projet">Mails</td><td class="quand">Quand tu as 5 minutes</td><td>Le tri des pubs de jujuwillis8 est en pause, il en reste environ 5 800</td></tr>
+    </table>
+  </section>
+
+  <footer>Bobby · ton journal du matin</footer>
+</div>
+</body>
+</html>
